@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">466469896602-qml3neiffh8sf1gn5e3bv133anpf7ejr.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">466469896602</string>
+    <string name="google_api_key" translatable="false">AIzaSyCd5Ck-7zh_IzBdiFbcxkXciuf9FbrRM80</string>
+    <string name="google_app_id" translatable="false">1:466469896602:android:6102c0a2b04311e1a23a23</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCd5Ck-7zh_IzBdiFbcxkXciuf9FbrRM80</string>
+    <string name="google_storage_bucket" translatable="false">neuralexchange-b6b7f.firebasestorage.app</string>
+    <string name="project_id" translatable="false">neuralexchange-b6b7f</string>
+</resources>

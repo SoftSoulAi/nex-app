@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "466469896602",
+    "project_id": "neuralexchange-b6b7f",
+    "storage_bucket": "neuralexchange-b6b7f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466469896602:android:6102c0a2b04311e1a23a23",
+        "android_client_info": {
+          "package_name": "com.usventures.nex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "466469896602-qml3neiffh8sf1gn5e3bv133anpf7ejr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd5Ck-7zh_IzBdiFbcxkXciuf9FbrRM80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "466469896602-qml3neiffh8sf1gn5e3bv133anpf7ejr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
